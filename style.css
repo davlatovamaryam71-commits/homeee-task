@@ -14,11 +14,13 @@
     justify-content: space-between;
     gap: 40px;
 }
-.div1img{
+.div1img {
     display: flex;
+    gap: 10px;
 }
 .div1img i{
-    margin: 18px;
+    font-size: 40px;
+    margin: 3px;
     background-color: rgba(255, 199, 40, 1);
 }
 .commit1{
